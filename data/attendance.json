@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796820849636,
+  "updatedAt": 1796820891441,
   "offlineQueue": [],
   "ghPendingPush": false,
   "ghFileSha": "",
@@ -16,18 +16,18 @@
     },
     "place1": {
       "id": "place1",
-      "name": "Nơi học ở Chiêm Hoá",
+      "name": "Học ở Chiêm Hoá",
       "lat": 22.1443998,
       "lng": 105.2694977,
-      "radius": 150,
+      "radius": 50,
       "fee": 0
     },
     "place2": {
       "id": "place2",
-      "name": "Nơi học ở Bình Thuận",
+      "name": "Học ở Bình Thuận",
       "lat": 21.7134722,
       "lng": 105.2344376,
-      "radius": 150,
+      "radius": 50,
       "fee": 0
     }
   },
