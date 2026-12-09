@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796820891441,
+  "updatedAt": 1796821890834,
   "offlineQueue": [],
   "ghPendingPush": false,
   "ghFileSha": "",
@@ -36,7 +36,8 @@
       "p1": {
         "checked": true,
         "time": "19:10",
-        "method": "manual"
+        "method": "manual",
+        "gpsDistance": null
       },
       "p2": null,
       "absent": null,
@@ -46,7 +47,8 @@
       "p1": {
         "checked": true,
         "time": "19:10",
-        "method": "manual"
+        "method": "manual",
+        "gpsDistance": null
       },
       "p2": null,
       "absent": null,
@@ -57,7 +59,8 @@
       "p2": {
         "checked": true,
         "time": "19:10",
-        "method": "manual"
+        "method": "manual",
+        "gpsDistance": null
       },
       "absent": null,
       "note": ""
@@ -67,7 +70,8 @@
       "p2": {
         "checked": true,
         "time": "19:10",
-        "method": "manual"
+        "method": "manual",
+        "gpsDistance": null
       },
       "absent": null,
       "note": ""
@@ -82,7 +86,8 @@
       "p1": {
         "checked": true,
         "time": "19:11",
-        "method": "manual"
+        "method": "manual",
+        "gpsDistance": null
       },
       "p2": null,
       "absent": null,
@@ -92,7 +97,8 @@
       "p1": {
         "checked": true,
         "time": "19:11",
-        "method": "manual"
+        "method": "gps-override",
+        "gpsDistance": 299
       },
       "p2": null,
       "absent": null,
