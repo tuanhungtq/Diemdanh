@@ -1,0 +1,102 @@
+{
+  "updatedAt": 1796820849636,
+  "offlineQueue": [],
+  "ghPendingPush": false,
+  "ghFileSha": "",
+  "settings": {
+    "childName": "Nhật Ký Đi Học Của Con",
+    "autoWeekend": true,
+    "cloudUrl": "",
+    "github": {
+      "owner": "tuanhungtq",
+      "repo": "Diemdanh",
+      "branch": "main",
+      "path": "data/attendance.json",
+      "token": ""
+    },
+    "place1": {
+      "id": "place1",
+      "name": "Nơi học ở Chiêm Hoá",
+      "lat": 22.1443998,
+      "lng": 105.2694977,
+      "radius": 150,
+      "fee": 0
+    },
+    "place2": {
+      "id": "place2",
+      "name": "Nơi học ở Bình Thuận",
+      "lat": 21.7134722,
+      "lng": 105.2344376,
+      "radius": 150,
+      "fee": 0
+    }
+  },
+  "records": {
+    "2026-12-01": {
+      "p1": {
+        "checked": true,
+        "time": "19:10",
+        "method": "manual"
+      },
+      "p2": null,
+      "absent": null,
+      "note": ""
+    },
+    "2026-12-02": {
+      "p1": {
+        "checked": true,
+        "time": "19:10",
+        "method": "manual"
+      },
+      "p2": null,
+      "absent": null,
+      "note": ""
+    },
+    "2026-12-03": {
+      "p1": null,
+      "p2": {
+        "checked": true,
+        "time": "19:10",
+        "method": "manual"
+      },
+      "absent": null,
+      "note": ""
+    },
+    "2026-12-04": {
+      "p1": null,
+      "p2": {
+        "checked": true,
+        "time": "19:10",
+        "method": "manual"
+      },
+      "absent": null,
+      "note": ""
+    },
+    "2026-12-07": {
+      "p1": null,
+      "p2": null,
+      "absent": "excused",
+      "note": ""
+    },
+    "2026-12-08": {
+      "p1": {
+        "checked": true,
+        "time": "19:11",
+        "method": "manual"
+      },
+      "p2": null,
+      "absent": null,
+      "note": ""
+    },
+    "2026-12-09": {
+      "p1": {
+        "checked": true,
+        "time": "19:11",
+        "method": "manual"
+      },
+      "p2": null,
+      "absent": null,
+      "note": ""
+    }
+  }
+}
