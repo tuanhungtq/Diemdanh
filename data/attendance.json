@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796826930172,
+  "updatedAt": 1796826932699,
   "offlineQueue": [],
   "ghPendingPush": false,
   "ghFileSha": "",
@@ -99,16 +99,6 @@
         "time": "19:11",
         "method": "gps-override",
         "gpsDistance": 299
-      },
-      "p2": null,
-      "absent": null,
-      "note": ""
-    },
-    "2026-11-02": {
-      "p1": {
-        "checked": true,
-        "time": "21:09",
-        "method": "manual"
       },
       "p2": null,
       "absent": null,
