@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1796821918294,
+  "updatedAt": 1796825389251,
   "offlineQueue": [],
   "ghPendingPush": false,
   "ghFileSha": "",
   "settings": {
-    "childName": "Nhật Ký Đi Học Của Con",
+    "childName": "Nhật Ký Đi Học Của Bo",
     "autoWeekend": true,
     "cloudUrl": "",
     "github": {
@@ -99,6 +99,16 @@
         "time": "19:11",
         "method": "gps-override",
         "gpsDistance": 299
+      },
+      "p2": null,
+      "absent": null,
+      "note": ""
+    },
+    "2026-11-02": {
+      "p1": {
+        "checked": true,
+        "time": "21:09",
+        "method": "manual"
       },
       "p2": null,
       "absent": null,
