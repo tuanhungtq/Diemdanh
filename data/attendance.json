@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796826944400,
+  "updatedAt": 1797123244348,
   "offlineQueue": [],
   "ghPendingPush": false,
   "ghFileSha": "",
@@ -201,6 +201,16 @@
         "method": "manual"
       },
       "p2": null,
+      "absent": null,
+      "note": ""
+    },
+    "2026-12-10": {
+      "p1": null,
+      "p2": {
+        "checked": true,
+        "time": "07:53",
+        "method": "manual"
+      },
       "absent": null,
       "note": ""
     }
